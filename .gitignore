@@ -1,0 +1,14 @@
+mysql/data/
+redis/data/*
+!redis/data/.gitkeep
+
+.env
+.env.*
+!.env.example
+
+*.log
+
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
